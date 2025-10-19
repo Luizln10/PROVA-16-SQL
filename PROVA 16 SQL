@@ -1,0 +1,13 @@
+CREATE TABLE Produtos (
+    ProdutoID INT AUTO_INCREMENT PRIMARY KEY,
+    NomeProduto VARCHAR(100) NOT NULL,
+    Quantidade INT NOT NULL,
+    Preco DECIMAL(10,2) NOT NULL
+);
+
+INSERT INTO Produtos (NomeProduto, Quantidade, Preco) VALUES 
+('Notebook Dell', 15, 2899.99),
+('Mouse Gamer', 50, 129.90),
+('Teclado Mecânico', 25, 349.50);
+
+SELECT * FROM Produtos;
